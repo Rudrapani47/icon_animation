@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+span {
+    background-color: url("https://www.google.com/imgres?q=bruce%20lee&imgurl=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FM%2FMV5BMTUwMTg4NDkzMV5BMl5BanBnXkFtZTYwMjU4Nzc2._V1_FMjpg_UX1000_.jpg&imgrefurl=https%3A%2F%2Fwww.imdb.com%2Fname%2Fnm0000045%2F&docid=WJg3MdvH1StgRM&tbnid=UnfCAjXwds_SSM&vet=12ahUKEwjFrabtlpyTAxUJWHADHdV-M60QnPAOegQIKhAB..i&w=1000&h=808&hcb=2&ved=2ahUKEwjFrabtlpyTAxUJWHADHdV-M60QnPAOegQIKhAB");
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: cover;
+}
